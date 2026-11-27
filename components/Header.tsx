@@ -15,9 +15,14 @@ const Header: React.FC = () => {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <nav className="flex justify-between items-center">
                     <Link to="/" className="cursor-pointer flex items-center gap-3">
-                        <Logo className="h-9 w-auto" />
+                        <Logo className="h-10 w-auto" />
+                        {/* nov 2026: era "LinguaX-Ai" con la X en violeta.
+                            Fuera el guion y el "-Ai", y fuera el resalte de la
+                            X: el isotipo de al lado YA es una X, así que
+                            pintarla otra vez en el texto duplicaba el mismo
+                            gesto dos veces seguidas. */}
                         <span className="text-3xl font-extrabold tracking-tight text-white">
-                            Lingua<span className="text-violet-500">X</span>-Ai
+                            LinguaX
                         </span>
                     </Link>
                     <div className="flex items-center space-x-1 border border-gray-700 rounded-lg p-1">
